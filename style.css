@@ -1,0 +1,167 @@
+*{
+    font-family: Roboto, Arial, Helvetica, sans-serif;
+    margin: auto;
+}
+
+.heroSection{
+    background-color: #1F2937;
+    color: #FFF;
+    padding:16px;
+}
+
+.menu{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 16px;
+    max-width: 1200px;
+}
+
+.menu a{
+    color:#FFF;
+    text-decoration: none;
+}
+
+.logo{
+    flex-grow: 3;
+}
+
+.logo img{
+    width: 180px;
+}
+
+.links ul{
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    gap: 32px;
+}
+
+.links li:hover{
+    transform: scale(1.2);
+}
+
+.intro{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 64px;
+    margin-bottom: 64px;
+    max-width: 1200px;
+}
+
+.textBloc{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 640px;
+}
+
+.btnBlue{
+    margin: initial;
+}
+
+.btnBlue button{
+    background-color: #3882F6;
+    padding: 8px 16px;
+    color:#FFF;
+    border-radius: 8px;
+    border: 0;
+}
+
+.btnBlue button:hover{
+    transform: scale(1.2);
+    transition: all ease-in 0.2s;
+}
+
+.image img{
+    max-width: 420px;
+    border-radius: 8px;
+}
+
+.image img:hover{
+    transform:translateY(-8px) ;
+    box-shadow: rgba(50, 50, 93, 0.35) 0px 50px 100px -20px, rgba(0, 0, 0, 0.4) 0px 30px 60px -30px;
+    transition: all ease-in 0.3s;
+}
+
+.infoSection{
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    max-width: 1200px;
+    padding: 64px 0 64px 0;
+}
+
+.infoSection h2{
+    font-size: 32px;
+}
+
+.infoSection img{
+    max-width: 380px;
+    border-radius: 8px;
+}
+
+.contentInfo{
+    margin-top: 24px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.blocInfo{
+    display: flex;
+    flex-direction: column;
+    gap: 21px;
+}
+
+.quoteSection{
+    background-color: #E5E7EB;
+    padding: 64px;
+}
+
+.contentQuote{
+    max-width: 1200px;
+    color: #1F2934;
+}
+
+.quote{
+    font-size: 32px;
+    font-weight: 300;
+}
+
+.nameQuote{
+    font-size: 24px;
+    text-align: right;
+}
+
+.footerSection{
+    padding: 64px;
+}
+
+.ctaBloc{
+    background-color: #3882F6;
+    padding: 32px;
+    color: #FFF;
+    display: flex;
+    border-radius: 8px;
+    max-width: 1200px;
+}
+
+.textFooter h3{
+    font-size: 24px;
+}
+
+.ctaBloc button{
+    padding: 8px 16px;
+    background-color: #3882F6;
+    border:2px solid #FFF;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 18px;
+    color: #FFF;
+}
+
+.ctaBloc button:hover{
+    transform: scale(1.2);
+    transition: all ease-in 0.2s;
+}
